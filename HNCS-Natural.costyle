@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<SL Engine="1100">
+	<E K="Clarity" V="6" />
+	<E K="ClarityMethod" V="1" />
+	<E K="ClarityStructure" V="2" />
+	<E K="ColorBalance" V="1;1;1" />
+	<E K="ColorBalanceHighlight" V="1.006;1.003;0.994" />
+	<E K="ColorBalanceMidtone" V="1;1;1" />
+	<E K="ColorBalanceShadow" V="0.994;0.997;1.005" />
+	<E K="Contrast" V="-8" />
+	<E K="GradationCurve" V="0,0;1,1" />
+	<E K="GradationCurveBlue" V="0,0;1,1" />
+	<E K="GradationCurveGreen" V="0,0;1,1" />
+	<E K="GradationCurveRed" V="0,0;1,1" />
+	<E K="GradationCurveY" V="0,0.012;0.25,0.225;0.75,0.775;1,0.985" />
+	<E K="HighlightRecoveryEx" V="-25" />
+	<E K="Name" V="HNCS Natural" />
+	<E K="Saturation" V="-12" />
+	<E K="ShadowRecovery" V="18" />
+	<E K="StyleSource" V="Styles" />
+	<E K="UUID" V="982b2e5c-9030-46a7-aced-6bdc8ef0fd37" />
+</SL>

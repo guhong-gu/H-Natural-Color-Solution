@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<SL Engine="1100">
+	<E K="Clarity" V="4" />
+	<E K="ClarityMethod" V="1" />
+	<E K="ClarityStructure" V="0" />
+	<E K="ColorBalance" V="1;1;1" />
+	<E K="ColorBalanceHighlight" V="1.012;1.006;0.984" />
+	<E K="ColorBalanceMidtone" V="1.004;1.001;0.992" />
+	<E K="ColorBalanceShadow" V="0.985;0.993;1.014" />
+	<E K="ColorCorrections" V="1,1,0,3,-8,3,106.57,37.76,47.64,-16.71,15.84,-38.63,35.43,20,0,0,0,0;1,1,0,0,-16,0,148,83.62,78.92,-22.78,21.38,-46.68,53.32,20,0,0,0,0;1,1,0,0,-20,0,168.51,191.83,229,-35.7,25.01,-26.42,73.58,20,0,0,0,0" />
+	<E K="Contrast" V="-10" />
+	<E K="GradationCurve" V="0,0;1,1" />
+	<E K="GradationCurveBlue" V="0,0;1,1" />
+	<E K="GradationCurveGreen" V="0,0;1,1" />
+	<E K="GradationCurveRed" V="0,0;1,1" />
+	<E K="GradationCurveY" V="0,0.025;0.2,0.185;0.5,0.505;0.8,0.815;1,0.975" />
+	<E K="HighlightRecoveryEx" V="-38" />
+	<E K="Name" V="HNCS X2D v2" />
+	<E K="Saturation" V="-18" />
+	<E K="ShadowRecovery" V="28" />
+	<E K="StyleSource" V="Styles" />
+	<E K="UUID" V="3b7c6e8d-2f6a-4a91-b0c5-9d1f6e2a5b73" />
+</SL>
