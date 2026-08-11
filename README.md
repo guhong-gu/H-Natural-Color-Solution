@@ -1,4 +1,4 @@
-# Hasselblad-Natural-Color-Solution
+# H-Natural-Color-Solution
 # HNCS X2D
 
 将 iPhone RAW 照片在 Capture One 中调出接近哈苏 HNCS（Hasselblad Natural Color Solution）自然色彩风格的 Capture One 预设。
